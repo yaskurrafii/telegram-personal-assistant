@@ -20,7 +20,7 @@ A personal assistant Telegram bot powered by Google Gemini AI. Features AI chat,
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/your-username/telegram-personal-assistant.git
+   git clone https://github.com/yaskurrafii/telegram-personal-assistant.git
    cd telegram-personal-assistant
    ```
 
